@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">
+        Switches your screen to grayscale when Instagram is open, and
+        back to color when you leave.
+    </string>
+    <string name="app_name">GrayscaleReels</string>
+</resources>

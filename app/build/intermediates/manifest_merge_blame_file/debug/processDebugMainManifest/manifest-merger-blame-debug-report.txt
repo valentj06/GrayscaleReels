@@ -1,0 +1,76 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.grayscalereels.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- no internet permission, don't need it -->
+12
+13
+14    <!-- WRITE_SECURE_SETTINGS can't be granted at runtime, has to be done via adb -->
+15    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+15-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:9:5-10:47
+15-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:9:22-77
+16    <!-- no launcher icon yet, add one later via Image Asset wizard -->
+17    <application
+17-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:13:5-41:19
+18        android:allowBackup="false"
+18-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:15:9-36
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:icon="@mipmap/ic_launcher"
+21-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:14:9-43
+22        android:label="GrayscaleReels"
+22-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:16:9-39
+23        android:testOnly="true"
+24        android:theme="@android:style/Theme.Material.Light" >
+24-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:17:9-60
+25        <activity
+25-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:19:9-26:20
+26            android:name="com.grayscalereels.app.MainActivity"
+26-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:20:13-41
+27            android:exported="true" >
+27-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:21:13-36
+28            <intent-filter>
+28-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:22:13-25:29
+29                <action android:name="android.intent.action.MAIN" />
+29-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:23:17-69
+29-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:23:25-66
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:24:17-77
+31-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:24:27-74
+32            </intent-filter>
+33        </activity>
+34
+35        <service
+35-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:28:9-39:19
+36            android:name="com.grayscalereels.app.ReelsAccessibilityService"
+36-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:29:13-54
+37            android:exported="false"
+37-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:32:13-37
+38            android:label="GrayscaleReels"
+38-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:30:13-43
+39            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+39-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:31:13-79
+40            <intent-filter>
+40-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:33:13-35:29
+41                <action android:name="android.accessibilityservice.AccessibilityService" />
+41-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:34:17-92
+41-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:34:25-89
+42            </intent-filter>
+43
+44            <meta-data
+44-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:36:13-38:72
+45                android:name="android.accessibilityservice"
+45-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:37:17-60
+46                android:resource="@xml/accessibility_service_config" />
+46-->C:\Users\valen\Downloads\GrayscaleReels(4)\GrayscaleReels\app\src\main\AndroidManifest.xml:38:17-69
+47        </service>
+48    </application>
+49
+50</manifest>

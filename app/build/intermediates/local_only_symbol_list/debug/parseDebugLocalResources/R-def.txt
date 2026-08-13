@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+drawable card_background
+drawable ic_launcher_foreground
+id master_switch
+id open_accessibility_settings_button
+id setup_section
+id status_permission
+id status_service
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_background
+mipmap ic_launcher_round
+string accessibility_service_description
+string app_name
+xml accessibility_service_config
