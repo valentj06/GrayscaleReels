@@ -2,6 +2,9 @@
 
 An Android app that turns your screen grayscale when Instagram is open. I made this because Reels is way less addictive without color.
 
+ ![Main screen](screenshots/Screenshot_20260813-013022.png)
+ ![Main screen](screenshots/Screenshot_20260813-013043.png)
+
 ## How it works
 
 Uses an Accessibility Service to detect when Instagram is in the foreground and flips on Android's built-in grayscale mode (same one Bedtime Mode uses). Turns back to color when you leave.
