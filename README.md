@@ -2,8 +2,8 @@
 
 An Android app that turns your screen grayscale when Instagram is open. I made this because Reels is way less addictive without color.
 
- ![Main screen](screenshots/Screenshot_20260813-013022.png)
- ![Main screen](screenshots/Screenshot_20260813-013043.png)
+<img src="screenshots/Screenshot_20260813-013022.png" width="300">
+<img src="screenshots/Screenshot_20260813-013043.png" width="300">
 
 ## How it works
 
